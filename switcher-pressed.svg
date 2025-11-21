@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 33.22 33.22">
+  <!-- Generator: Adobe Illustrator 29.8.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 2)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: #260000;
+      }
+
+      .st1 {
+        fill: red;
+        stroke: #260000;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2">
+    <g id="Switcher_PRessed">
+      <path class="st1" d="M32.72,16.6c0,8.9-7.2,16.11-16.1,16.12C7.72,32.72.51,25.52.5,16.62.49,7.72,7.7.51,16.6.5h0c8.89,0,16.1,7.18,16.11,16.07v.03h.01Z"/>
+      <g>
+        <polygon class="st0" points="14.1 16.5 11.07 16.5 11.07 12.72 16.54 12.72 16.54 14.04 18.34 14.04 18.34 10.98 9.45 10.98 9.45 18.37 14.1 18.37 14.1 16.5"/>
+        <path class="st0" d="M14.85,14.66v7.59h9v-7.59h-9ZM22.01,20.45h-5.47v-3.95h5.47v3.95Z"/>
+      </g>
+    </g>
+  </g>
+</svg>
